@@ -1,0 +1,11 @@
+name = "PlanarC43"
+version = "0.1.0"
+defaultTargets = ["PlanarC43"]
+
+[[lean_lib]]
+name = "PlanarC43"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.24.0"
