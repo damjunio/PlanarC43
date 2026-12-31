@@ -1,4 +1,4 @@
-# The sharp interior $C^{1,1/3}$ estimate for planar infinity-harmonic functions
+# Sharp $C^{4/3}$ estimates for planar infinity-harmonic functions
 
 Lean 4 companion to the paper by Damião Júnio Araújo (Universidade Federal da Paraíba).
 
