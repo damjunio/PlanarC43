@@ -1,6 +1,9 @@
 {
   "title": "Sharp C^{4/3} estimates for planar infinity-harmonic functions: Lean 4 formalization",
   "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
   "creators": [
     {
       "name": "Araújo, Damião Júnio",
