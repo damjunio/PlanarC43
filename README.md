@@ -1,4 +1,6 @@
-# Sharp $C^{4/3}$ estimates for planar infinity-harmonic functions
+# Sharp C<sup>4/3</sup> estimates for planar infinity-harmonic functions
+
+[![Lean Verification](https://github.com/damjunio/PlanarC43/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/damjunio/PlanarC43/actions/workflows/lean.yml)
 
 Lean 4 companion to the paper by Damião Júnio Araújo (Universidade Federal da Paraíba).
 
