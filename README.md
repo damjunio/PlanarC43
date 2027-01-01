@@ -2,6 +2,8 @@
 
 [![Lean Verification](https://github.com/damjunio/PlanarC43/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/damjunio/PlanarC43/actions/workflows/lean.yml)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25854254.svg)](https://doi.org/10.5281/zenodo.25854254)
+
 Lean 4 companion to the paper by Damião Júnio Araújo (Universidade Federal da Paraíba).
 
 ## What is verified
